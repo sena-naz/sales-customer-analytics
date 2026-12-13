@@ -120,3 +120,7 @@ The project includes 10 SQL queries:
 Sena Naz Benli
 
 Management Information Systems
+
+## Dashboard Preview
+
+![Sales Dashboard](Ekran%20Resmi%202026-12-13%2015.29.33.png)
